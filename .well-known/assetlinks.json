@@ -1,1 +1,39 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.drchoucha.twa","sha256_cert_fingerprints":["3D:E9:8F:5F:59:FE:05:08:24:54:80:39:89:E0:32:FC:FB:28:F4:0E:15:51:7E:BA:E8:93:60:64:E3:0F:88:D9"]}},{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.drchoucha.mosquedisplay","sha256_cert_fingerprints":["1C:73:66:0D:DF:F3:B2:95:03:72:38:57:61:DE:B0:F8:FE:FF:4D:99:14:10:E8:FA:47:EA:DE:58:D4:81:99:E9"]}}]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.drchoucha.twa",
+      "sha256_cert_fingerprints": [
+        "3D:E9:8F:5F:59:FE:05:08:24:54:80:39:89:E0:32:FC:FB:28:F4:0E:15:51:7E:BA:E8:93:60:64:E3:0F:88:D9"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.drchoucha.mosquedisplay",
+      "sha256_cert_fingerprints": [
+        "1C:73:66:0D:DF:F3:B2:95:03:72:38:57:61:DE:B0:F8:FE:FF:4D:99:14:10:E8:FA:47:EA:DE:58:D4:81:99:E9"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.drchoucha.sahl",
+      "sha256_cert_fingerprints": [
+        "1E:6B:26:1D:5A:48:F7:EA:CC:7D:DA:59:2C:C5:9D:F0:F0:0A:0D:98:CC:28:7B:D7:05:B9:AB:1A:A7:31:15:F7",
+        "8B:01:2E:E9:B7:DB:C1:65:08:BF:3B:54:A1:40:B3:4C:78:A6:4A:36:DE:2F:A6:B0:37:85:10:83:AD:5D:D2:E0"
+      ]
+    }
+  }
+]
